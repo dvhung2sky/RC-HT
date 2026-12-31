@@ -1,0 +1,5 @@
+numpy==2.4.3
+scipy==1.17.1
+scikit-learn==1.6.1
+torch==2.11.0
+openseespy==3.8.0.0
